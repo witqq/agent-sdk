@@ -12,7 +12,7 @@
     "build": "npm run build -w packages/sdk",
     "install:demo-frontend": "npm ci --prefix packages/demo/frontend --no-audit --no-fund",
     "build:demo-frontend": "npm run --prefix packages/demo/frontend build",
-    "test": "npm run test -w packages/sdk",
+    "test": "node --test scripts/package-check.test.mjs && npm run test -w packages/sdk",
     "test:e2e": "npm run test:e2e -w packages/sdk",
     "test:all": "npm run test:all -w packages/sdk",
     "typecheck": "npm run typecheck -w packages/sdk",
